@@ -1,7 +1,7 @@
 Sends an alert to the interface menu for a specific add-on allowing the button to glow and display extra information.
-   ```lua
-   Event_FireGenericEvent("InterfaceMenuList_AlertAddOn", AddonName, {IsGlowing, TooltipAppend, Value})
-   ```
+  ```lua
+  Event_FireGenericEvent("InterfaceMenuList_AlertAddOn", AddonName, {IsGlowing, TooltipAppend, Value})
+  ```
 
 Parameter     | Required | Type    | Description
 ------------- | -------- | ------- | -----------
@@ -12,10 +12,9 @@ Value         | No       | Integer | Value shown at the bottom of the interface 
 
 **For example:**
 Sending an Addon alert to the Interface Menu List is very similar to registering your addon:
-   ```lua
-   function Abilities:UpdateInterfaceMenuAlerts()
-     local nPoints = GameLib.GetAbilityPoints() + AbilityBook.GetAvailablePower()
- 
-     Event_FireGenericEvent("InterfaceMenuList_AlertAddOn", Apollo.GetString("InterfaceMenu_AbilityBuilder"), {nPoints > 0, nil, nPoints})
-   end
-   ```
+  ```lua
+  function Abilities:UpdateInterfaceMenuAlerts()
+    local nPoints = GameLib.GetAbilityPoints() + AbilityBook.GetAvailablePower()
+    Event_FireGenericEvent("InterfaceMenuList_AlertAddOn", Apollo.GetString("InterfaceMenu_AbilityBuilder"), {nPoints > 0, nil, nPoints})
+  end
+  ```
