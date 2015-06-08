@@ -27,6 +27,18 @@ Event | Type | Description
 ----- | ---- | ------------
 [[ActionSetError]] | R | Triggered when ActionSet (LAS) fails to switch
 
+## Adventures
+Event | Type | Description
+----- | ---- | ------------
+[[AdvLevianBayHideUI]] | |  
+[[AdvLevianBayTeamDead]] | |  
+[[AdvLevianBayUpdatePosition]] | |  
+[[AdvLevianBayUpdateProgress]] | |  
+[[AdvMalgraveHideResource]] | |  
+[[AdvMalgraveResourceSet]] | |  
+[[AdvMalgraveShowResource]] | |  
+[[AdvMalgraveUpdateResource]] | |  
+
 ## Challenges
 Event | Type | Description
 ----- | ---- | ------------
@@ -54,6 +66,8 @@ Event | Type | Description
 [[ChallengeUpdated]] | |  
 
 ## Datacron
+Event | Type | Description
+----- | ---- | ------------
 
 ## Interface Menu
 Event | Type | Description
@@ -78,14 +92,6 @@ Event | Type | Description
 * [[AcceptProgressInput]]
 
 * [[ActivateCCStateStun]]
-* [[AdvLevianBayHideUI]]
-* [[AdvLevianBayTeamDead]]
-* [[AdvLevianBayUpdatePosition]]
-* [[AdvLevianBayUpdateProgress]]
-* [[AdvMalgraveHideResource]]
-* [[AdvMalgraveResourceSet]]
-* [[AdvMalgraveShowResource]]
-* [[AdvMalgraveUpdateResource]]
 * [[AlertAchievement]]
 * [[AlertTitle]]
 * [[AlternateTargetUnitChanged]]
