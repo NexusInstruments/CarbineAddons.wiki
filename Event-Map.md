@@ -1,11 +1,33 @@
 Events that are followed by an **(R)** are generally sent by the game system and can be listened for. Events that are followed by a **(F)** are generally fired by add-ons to raise events to the game system.
 
-## Interface Menu 
-[[InterfaceMenuListHasLoaded]] (R)
+## Achievements
+Event | Type | Description
+----- | ---- | ------------ 
+[[AchievementGranted]] | R | Triggered when Player earns an Achievement
+[[AchievementUpdated]] | R | Triggered when Player Achievement is updated
 
-[[InterfaceMenuList_NewAddOn]] (F)
+## Action Bar
+[[ActionBarLoaded]] | R | Triggered when the ActionBar finished loading
+[[ActionBarNonSpellShortcutAddFailed]] | R | Triggered when a Macro or non-combat ability fails
+[[ActionBarReady]] | R | Triggered when the ActionBar is ready for use
 
-[[InterfaceMenuList_AlertAddOn]] (F)
+## Action Set
+[[ActionSetError]] | R | Triggered when ActionSet (LAS) fails to switch
+
+## Interface Menu
+Event | Type | Description
+----- | ---- | ------------ 
+[[InterfaceMenu_Keybindings]] | |
+[[InterfaceMenuList_AlertAddOn]] | F | Notifies Interface Menu of an Addon Alert
+[[InterfaceMenuListHasLoaded]] | R | Triggered when Interface Menu Loads
+[[InterfaceMenuList_NewAddOn]] | F | Notifies Interface Menu of a New Addon
+[[InterfaceMenu_ToggleInventory]] | |
+[[InterfaceMenu_ToggleLoreWindow]] | |
+[[InterfaceMenu_ToggleMacro]] | |
+[[InterfaceMenu_ToggleMarketplaceListings]] | |
+[[InterfaceMenu_ToggleReportBug]] | |
+[[InterfaceMenu_ToggleReportPlayer]] | |
+[[InterfaceMenu_ToggleSets]] | |
 
 
 ## Undocumented
@@ -18,12 +40,6 @@ Events that are followed by an **(R)** are generally sent by the game system and
 * [[AccountOperationResults]]
 * [[AccountPendingItemsUpdate]]
 * [[AccountSupportTicketResult]]
-* [[AchievementGranted]]
-* [[AchievementUpdated]]
-* [[ActionBarLoaded]]
-* [[ActionBarNonSpellShortcutAddFailed]]
-* [[ActionBarReady]]
-* [[ActionSetError]]
 * [[ActivateCCStateStun]]
 * [[AdvLevianBayHideUI]]
 * [[AdvLevianBayTeamDead]]
@@ -491,17 +507,6 @@ Events that are followed by an **(R)** are generally sent by the game system and
 * [[Inspect]]
 * [[Interaction]]
 * [[InteractiveUnitChanged]]
-* [[InterfaceMenu_Keybindings]]
-* [[InterfaceMenuList_AlertAddOn]]
-* [[InterfaceMenuListHasLoaded]]
-* [[InterfaceMenuList_NewAddOn]]
-* [[InterfaceMenu_ToggleInventory]]
-* [[InterfaceMenu_ToggleLoreWindow]]
-* [[InterfaceMenu_ToggleMacro]]
-* [[InterfaceMenu_ToggleMarketplaceListings]]
-* [[InterfaceMenu_ToggleReportBug]]
-* [[InterfaceMenu_ToggleReportPlayer]]
-* [[InterfaceMenu_ToggleSets]]
 * [[InvokeCraftingWindow]]
 * [[InvokeFriendsList]]
 * [[InvokeNeighborsList]]
