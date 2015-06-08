@@ -1,5 +1,14 @@
 Events that are followed by an **(R)** are generally sent by the game system and can be listened for. Events that are followed by a **(F)** are generally fired by add-ons to raise events to the game system.
 
+## Account
+Event | Type | Description
+----- | ---- | ------------ 
+[[AccountEntitlementUpdate]] | |  
+[[AccountInventoryUpdate]] | |  
+[[AccountOperationResults]] | |  
+[[AccountPendingItemsUpdate]] | |  
+[[AccountSupportTicketResult]] | |  
+
 ## Achievements
 Event | Type | Description
 ----- | ---- | ------------ 
@@ -17,6 +26,34 @@ Event | Type | Description
 Event | Type | Description
 ----- | ---- | ------------
 [[ActionSetError]] | R | Triggered when ActionSet (LAS) fails to switch
+
+## Challenges
+Event | Type | Description
+----- | ---- | ------------
+[[ChallengeAbandon]] | |  
+[[ChallengeAbandonConfirmed]] | |  
+[[ChallengeActivate]] | |  
+[[ChallengeAreaRestriction]] | |  
+[[ChallengeCompleted]] | |  
+[[ChallengeCompletedSound]] | |  
+[[ChallengeFailArea]] | |  
+[[ChallengeFailSound]] | |  
+[[ChallengeFailTime]] | |  
+[[ChallengeFlashStartLocation]] | |  
+[[ChallengeLeftArea]] | |  
+[[ChallengeLog_UpdateShareChallengePreference]] | |  
+[[ChallengeRewardListReady]] | |  
+[[ChallengeRewardReady]] | |  
+[[ChallengeRewardShow]] | |  
+[[ChallengeReward_SpinBegin]] | |  
+[[ChallengeReward_SpinEnd]] | |  
+[[ChallengeShared]] | |  
+[[ChallengesShow_NoHide]] | |  
+[[ChallengeTierAchieved]] | |  
+[[ChallengeUnlocked]] | |  
+[[ChallengeUpdated]] | |  
+
+## Datacron
 
 ## Interface Menu
 Event | Type | Description
@@ -39,11 +76,7 @@ Event | Type | Description
 * [[AbilityAMPs_ToggleDirtyBit]]
 * [[AbilityBookChange]]
 * [[AcceptProgressInput]]
-* [[AccountEntitlementUpdate]]
-* [[AccountInventoryUpdate]]
-* [[AccountOperationResults]]
-* [[AccountPendingItemsUpdate]]
-* [[AccountSupportTicketResult]]
+
 * [[ActivateCCStateStun]]
 * [[AdvLevianBayHideUI]]
 * [[AdvLevianBayTeamDead]]
@@ -69,28 +102,6 @@ Event | Type | Description
 * [[BuybackItemsUpdated]]
 * [[CanVacuumChange]]
 * [[CasterResurrectedPlayer]]
-* [[ChallengeAbandon]]
-* [[ChallengeAbandonConfirmed]]
-* [[ChallengeActivate]]
-* [[ChallengeAreaRestriction]]
-* [[ChallengeCompleted]]
-* [[ChallengeCompletedSound]]
-* [[ChallengeFailArea]]
-* [[ChallengeFailSound]]
-* [[ChallengeFailTime]]
-* [[ChallengeFlashStartLocation]]
-* [[ChallengeLeftArea]]
-* [[ChallengeLog_UpdateShareChallengePreference]]
-* [[ChallengeRewardListReady]]
-* [[ChallengeRewardReady]]
-* [[ChallengeRewardShow]]
-* [[ChallengeReward_SpinBegin]]
-* [[ChallengeReward_SpinEnd]]
-* [[ChallengeShared]]
-* [[ChallengesShow_NoHide]]
-* [[ChallengeTierAchieved]]
-* [[ChallengeUnlocked]]
-* [[ChallengeUpdated]]
 * [[ChangeWorld]]
 * [[CharacterCreated]]
 * [[CharacterEldanAugmentationsUpdated]]
