@@ -7,11 +7,15 @@ Event | Type | Description
 [[AchievementUpdated]] | R | Triggered when Player Achievement is updated
 
 ## Action Bar
+Event | Type | Description
+----- | ---- | ------------
 [[ActionBarLoaded]] | R | Triggered when the ActionBar finished loading
 [[ActionBarNonSpellShortcutAddFailed]] | R | Triggered when a Macro or non-combat ability fails
 [[ActionBarReady]] | R | Triggered when the ActionBar is ready for use
 
 ## Action Set
+Event | Type | Description
+----- | ---- | ------------
 [[ActionSetError]] | R | Triggered when ActionSet (LAS) fails to switch
 
 ## Interface Menu
