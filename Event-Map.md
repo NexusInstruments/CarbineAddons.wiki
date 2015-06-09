@@ -65,9 +65,18 @@ Event | Type | Description
 [[ChallengeUnlocked]] | |  
 [[ChallengeUpdated]] | |  
 
-## Datacron
+## Datachron
 Event | Type | Description
 ----- | ---- | ------------
+[[DatachronCallCleared]] | |  
+[[DatachronCallIncoming]] | |  
+[[DatachronCallMissed]] | |  
+[[Datachron_HideCallPulse]] | |  
+[[Datachron_LoadHousingContent]] | |  
+[[Datachron_LoadPathSoldierContent]] | |  
+[[Datachron_LoadQuestHoldoutContent]] | |  
+[[DatachronPanel_PlayerPathShow]] | |  
+[[Datachron_ToggleHoldoutContent]] | |  
 
 ## Interface Menu
 Event | Type | Description
@@ -204,15 +213,6 @@ Event | Type | Description
 * [[CREDDOperationHistoryResults]]
 * [[CSIKeyPressed]]
 * [[DamageOrHealingDone]]
-* [[DatachronCallCleared]]
-* [[DatachronCallIncoming]]
-* [[DatachronCallMissed]]
-* [[Datachron_HideCallPulse]]
-* [[Datachron_LoadHousingContent]]
-* [[Datachron_LoadPathSoldierContent]]
-* [[Datachron_LoadQuestHoldoutContent]]
-* [[DatachronPanel_PlayerPathShow]]
-* [[Datachron_ToggleHoldoutContent]]
 * [[DatacubePlaybackEnded]]
 * [[DatacubeUpdated]]
 * [[Death]]
