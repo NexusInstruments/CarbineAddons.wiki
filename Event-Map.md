@@ -1,5 +1,20 @@
 Events that are followed by an **(R)** are generally sent by the game system and can be listened for. Events that are followed by a **(F)** are generally fired by add-ons to raise events to the game system.
 
+## Game
+Event | Type | Description
+----- | ---- | ------------ 
+* [[KeyBindingKeyChanged]]
+* [[KeyBindingUpdated]]
+* [[KeyDown]]
+* [[SubZoneChanged]]
+* [[SystemKeyDown]]
+
+## Windows Management
+Event | Type | Description
+----- | ---- | ------------ 
+[[WindowManagementAdd]] | | 
+[[WindowManagementReady]] | | 
+[[WindowManagementUpdate]] | | 
 ## Account
 Event | Type | Description
 ----- | ---- | ------------ 
@@ -14,6 +29,8 @@ Event | Type | Description
 ----- | ---- | ------------ 
 [[AchievementGranted]] | R | Triggered when Player earns an Achievement
 [[AchievementUpdated]] | R | Triggered when Player Achievement is updated
+[[AlertAchievement]] | | 
+[[AlertTitle]] | | 
 
 ## Action Bar
 Event | Type | Description
@@ -105,6 +122,7 @@ Event | Type | Description
 * [[CombatLogTransference]]
 * [[CombatLogVitalModifier]]
 * [[CombatMomentum]]
+* [[EnteredCombat]]
 
 ## Communicator
 * [[CommDisplay_Closed]]
@@ -127,6 +145,7 @@ Event | Type | Description
 * [[CostumeSaveResult]]
 * [[CostumeSet]]
 * [[CostumeUnlockResult]]
+* [[DyeLearned]]
 
 ## Crafting
 * [[CraftingDiscoveryHotCold]]
@@ -135,6 +154,13 @@ Event | Type | Description
 * [[CraftingSchematicLearned]]
 * [[CraftingStationClose]]
 * [[CraftingUpdateCurrent]]
+* [[TradeskillAchievementUpdate]]
+* [[TradeskillEngravingStationClose]]
+* [[TradeskillEngravingStationOpen]]
+* [[TradeSkillFloater]]
+* [[TradeskillLearnedFromTHOR]]
+* [[TradeSkillSigilResult]]
+* [[TradeSkills_Learned]]
 
 ## CREDD
 
@@ -344,15 +370,22 @@ Event | Type | Description
 ## Lore
 
 ## Path
+* [[SoldierHoldoutDeath]]
+* [[SoldierHoldoutEnd]]
+* [[SoldierHoldoutNextWave]]
+* [[SoldierHoldoutStatus]]
 
 ## Player
 
 ## Trade
 
-## Windows Management
-* [[WindowManagementAdd]]
-* [[WindowManagementReady]]
-* [[WindowManagementUpdate]]
+## War Party
+* [[WarPartyBankerOpen]]
+* [[WarPartyBattleClose]]
+* [[WarPartyBattleOpen]]
+* [[WarPartyBossTokensUpdated]]
+* [[WarPartyMatchResults]]
+* [[WarplotBattleStateChanged]]
 
 ## Undocumented
 * [[AbilitiesWindowClose]]
@@ -360,8 +393,6 @@ Event | Type | Description
 * [[AbilityBookChange]]
 * [[AcceptProgressInput]]
 * [[ActivateCCStateStun]]
-* [[AlertAchievement]]
-* [[AlertTitle]]
 * [[AlternateTargetUnitChanged]]
 * [[AlwaysHideTradeskills]]
 * [[AlwaysShowTradeskills]]
@@ -414,9 +445,7 @@ Event | Type | Description
 * [[DragDropSysBegin]]
 * [[DragDropSysEnd]]
 * [[Dungeons_IncreasePoints]]
-* [[DyeLearned]]
 * [[ElderPointsGained]]
-* [[EnteredCombat]]
 * [[EpisodeStateChanged]]
 * [[ErrorDialogSetSelection]]
 * [[Event_ArenaTeamCreatedOrDisbanded]]
@@ -569,13 +598,7 @@ Event | Type | Description
 * [[HazardRemoveMinimapUnit]]
 * [[HazardShowMinimapUnit]]
 * [[HazardUpdated]]
-* [[HideAllTutorials]]
-* [[HideBank]]
-* [[HideClueUI]]
-* [[HideCommDisplay]]
-* [[HideDye]]
-* [[HideIncapacitationBar]]
-* [[HideInstanceGameModeDialog]]
+
 * [[HighlightProgressOption]]
 * [[HintArrowDistanceUpdate]]
 * [[HudAlert_ToggleLoreWindow]]
@@ -608,9 +631,6 @@ Event | Type | Description
 * [[ItemModified]]
 * [[ItemRemoved]]
 * [[ItemSentToCrate]]
-* [[KeyBindingKeyChanged]]
-* [[KeyBindingUpdated]]
-* [[KeyDown]]
 * [[LevelUpUnlock_AbilityTier2]]
 * [[LevelUpUnlock_AbilityTier3]]
 * [[LevelUpUnlock_AbilityTier4]]
@@ -891,6 +911,73 @@ Event | Type | Description
 * [[SettlerHubClose]]
 * [[SettlerHubReward]]
 * [[SettlerHubUpdated]]
+
+* [[SpecChanged]]
+* [[SpellCastFailed]]
+* [[SplitItemStack]]
+* [[StanceChanged]]
+* [[StartSpellThreshold]]
+* [[StopTalkingCommDisplay]]
+* [[StoryPanelDialog_Hide]]
+* [[StoryPanelDialog_Show]]
+* [[StunVGPressed]]
+* [[SuggestedMenuResult]]
+* [[SupplySatchelClosed]]
+* [[SupplySatchelOpen]]
+* [[TargetUnitChanged]]
+* [[TaxiWindowClose]]
+* [[TicketToBugDialog]]
+* [[TopLevelWindowMove]]
+* [[TriggerDemoOptions]]
+* [[TutorialPlaybackEnded]]
+* [[Tutorial_RequestUIAnchor]]
+* [[Tutorial_RequestUIAnchorResponse]]
+* [[UI_EffectiveLevelChanged]]
+* [[UI_LevelChanged]]
+* [[UI_XPChanged]]
+* [[UnavailableMail]]
+* [[UnitActivationTypeChanged]]
+* [[UnitCreated]]
+* [[UnitDestroyed]]
+* [[UnitEnteredCombat]]
+* [[UnitEvaded]]
+* [[UnitGibbed]]
+* [[UnitGuildNameplateChanged]]
+* [[UnitLevelChanged]]
+* [[UnitMemberOfGuildChange]]
+* [[UnitMiniMapMarkerChanged]]
+* [[UnitNameChanged]]
+* [[UnitPvpFlagsChanged]]
+* [[UnitTextBubbleCreate]]
+* [[UnitTextBubblesDestroyed]]
+* [[UnitTitleChanged]]
+* [[UpdateCCStateStun]]
+* [[UpdateGearScore]]
+* [[UpdateInventory]]
+* [[UpdatePathXp]]
+* [[UpdateRecent]]
+* [[UpdateResurrectDialog]]
+* [[UpdateSoldierBuild]]
+* [[UpdateSpellThreshold]]
+* [[VarChange_FrameCount]]
+* [[VarChange_ZoneName]]
+* [[VendorItemsUpdated]]
+* [[WhoResponse]]
+* [[ZoneMap_OpenMapToQuest]]
+* [[ZoneMapPing]]
+* [[ZoneMapPlayerIndicatorUpdated]]
+* [[ZoneMap_TimeOutCityDirectionEvent]]
+* [[ZoneMapUpdateHexGroup]]
+* [[ZoneMapWindowModeChange]]
+
+## Interface
+* [[HideAllTutorials]]
+* [[HideBank]]
+* [[HideClueUI]]
+* [[HideCommDisplay]]
+* [[HideDye]]
+* [[HideIncapacitationBar]]
+* [[HideInstanceGameModeDialog]]
 * [[ShowActionBarShortcut]]
 * [[ShowActionBarShortcutDocked]]
 * [[ShowBank]]
@@ -906,27 +993,6 @@ Event | Type | Description
 * [[ShowQuestLog]]
 * [[ShowResurrectDialog]]
 * [[ShowTutorial]]
-* [[SoldierHoldoutDeath]]
-* [[SoldierHoldoutEnd]]
-* [[SoldierHoldoutNextWave]]
-* [[SoldierHoldoutStatus]]
-* [[SpecChanged]]
-* [[SpellCastFailed]]
-* [[SplitItemStack]]
-* [[StanceChanged]]
-* [[StartSpellThreshold]]
-* [[StopTalkingCommDisplay]]
-* [[StoryPanelDialog_Hide]]
-* [[StoryPanelDialog_Show]]
-* [[StunVGPressed]]
-* [[SubZoneChanged]]
-* [[SuggestedMenuResult]]
-* [[SupplySatchelClosed]]
-* [[SupplySatchelOpen]]
-* [[SystemKeyDown]]
-* [[TargetUnitChanged]]
-* [[TaxiWindowClose]]
-* [[TicketToBugDialog]]
 * [[ToggleAbilitiesWindow]]
 * [[ToggleAchievementWindow]]
 * [[ToggleAuctionList]]
@@ -970,58 +1036,5 @@ Event | Type | Description
 * [[ToggleTradeSkillsInventory]]
 * [[ToggleWhoWindow]]
 * [[ToggleZoneMap]]
-* [[TopLevelWindowMove]]
-* [[TradeskillAchievementUpdate]]
-* [[TradeskillEngravingStationClose]]
-* [[TradeskillEngravingStationOpen]]
-* [[TradeSkillFloater]]
-* [[TradeskillLearnedFromTHOR]]
-* [[TradeSkillSigilResult]]
-* [[TradeSkills_Learned]]
-* [[TriggerDemoOptions]]
-* [[TutorialPlaybackEnded]]
-* [[Tutorial_RequestUIAnchor]]
-* [[Tutorial_RequestUIAnchorResponse]]
-* [[UI_EffectiveLevelChanged]]
-* [[UI_LevelChanged]]
-* [[UI_XPChanged]]
-* [[UnavailableMail]]
-* [[UnitActivationTypeChanged]]
-* [[UnitCreated]]
-* [[UnitDestroyed]]
-* [[UnitEnteredCombat]]
-* [[UnitEvaded]]
-* [[UnitGibbed]]
-* [[UnitGuildNameplateChanged]]
-* [[UnitLevelChanged]]
-* [[UnitMemberOfGuildChange]]
-* [[UnitMiniMapMarkerChanged]]
-* [[UnitNameChanged]]
-* [[UnitPvpFlagsChanged]]
-* [[UnitTextBubbleCreate]]
-* [[UnitTextBubblesDestroyed]]
-* [[UnitTitleChanged]]
-* [[UpdateCCStateStun]]
-* [[UpdateGearScore]]
-* [[UpdateInventory]]
-* [[UpdatePathXp]]
-* [[UpdateRecent]]
-* [[UpdateResurrectDialog]]
-* [[UpdateSoldierBuild]]
-* [[UpdateSpellThreshold]]
-* [[VarChange_FrameCount]]
-* [[VarChange_ZoneName]]
-* [[VendorItemsUpdated]]
-* [[WarPartyBankerOpen]]
-* [[WarPartyBattleClose]]
-* [[WarPartyBattleOpen]]
-* [[WarPartyBossTokensUpdated]]
-* [[WarPartyMatchResults]]
-* [[WarplotBattleStateChanged]]
-* [[WhoResponse]]
-* [[ZoneMap_OpenMapToQuest]]
-* [[ZoneMapPing]]
-* [[ZoneMapPlayerIndicatorUpdated]]
-* [[ZoneMap_TimeOutCityDirectionEvent]]
-* [[ZoneMapUpdateHexGroup]]
-* [[ZoneMapWindowModeChange]]
+
+## Misc
