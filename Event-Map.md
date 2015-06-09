@@ -3,6 +3,8 @@ Events that are followed by an **(R)** are generally sent by the game system and
 ## Game
 Event | Type | Description
 ----- | ---- | ------------ 
+* [[AlternateTargetUnitChanged]]
+* [[TargetUnitChanged]]
 * [[GameClickProp]]
 * [[GameClickUnit]]
 * [[GameClickWorld]]
@@ -21,6 +23,7 @@ Event | Type | Description
 [[WindowManagementAdd]] | | 
 [[WindowManagementReady]] | | 
 [[WindowManagementUpdate]] | | 
+
 ## Account
 Event | Type | Description
 ----- | ---- | ------------ 
@@ -28,7 +31,8 @@ Event | Type | Description
 [[AccountInventoryUpdate]] | |  
 [[AccountOperationResults]] | |  
 [[AccountPendingItemsUpdate]] | |  
-[[AccountSupportTicketResult]] | |  
+[[AccountSupportTicketResult]] | | 
+ 
 
 ## Achievements
 Event | Type | Description
@@ -494,7 +498,6 @@ Event | Type | Description
 * [[AbilityBookChange]]
 * [[AcceptProgressInput]]
 * [[ActivateCCStateStun]]
-* [[AlternateTargetUnitChanged]]
 * [[AlwaysHideTradeskills]]
 * [[AlwaysShowTradeskills]]
 * [[AppearanceChanged]]
@@ -916,7 +919,6 @@ Event | Type | Description
 * [[SuggestedMenuResult]]
 * [[SupplySatchelClosed]]
 * [[SupplySatchelOpen]]
-* [[TargetUnitChanged]]
 * [[TaxiWindowClose]]
 * [[TicketToBugDialog]]
 * [[TopLevelWindowMove]]
