@@ -65,6 +65,22 @@ Event | Type | Description
 [[ChallengeUnlocked]] | |  
 [[ChallengeUpdated]] | |  
 
+## Character
+
+## Chat
+
+## Combat
+
+## Communicator
+
+## Contract
+
+## Costume
+
+## Crafting
+
+## CREDD
+
 ## Datachron
 Event | Type | Description
 ----- | ---- | ------------
@@ -77,6 +93,16 @@ Event | Type | Description
 [[Datachron_LoadQuestHoldoutContent]] | |  
 [[DatachronPanel_PlayerPathShow]] | |  
 [[Datachron_ToggleHoldoutContent]] | |  
+
+## Duel
+
+## Friends
+
+## Group
+
+## Guild
+
+## Housing
 
 ## Interface Menu
 Event | Type | Description
