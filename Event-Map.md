@@ -141,6 +141,12 @@ Event | Type | Description
 * [[CostumeUnlockResult]]
 
 ## Crafting
+* [[CraftingDiscoveryHotCold]]
+* [[CraftingInterrupted]]
+* [[CraftingSchematicComplete]]
+* [[CraftingSchematicLearned]]
+* [[CraftingStationClose]]
+* [[CraftingUpdateCurrent]]
 
 ## CREDD
 
@@ -158,6 +164,10 @@ Event | Type | Description
 [[Datachron_ToggleHoldoutContent]] | |  
 
 ## Duel
+* [[DuelAccepted]]
+* [[DuelCancelWarning]]
+* [[DuelLeftArea]]
+* [[DuelStateChanged]]
 
 ## Friends
 * [[FriendshipAccountCharacterLevelUpdate]]
@@ -187,6 +197,51 @@ Event | Type | Description
 ## Guild
 
 ## Housing
+* [[HousingActivateDecorIcon]]
+* [[HousingBasicsUpdated]]
+* [[HousingBuildComplete]]
+* [[HousingBuildStarted]]
+* [[HousingButtonCrate]]
+* [[HousingButtonLandscape]]
+* [[HousingButtonList]]
+* [[HousingButtonRemodel]]
+* [[HousingButtonVendor]]
+* [[HousingConfirmReplace]]
+* [[HousingDeactivateDecorIcon]]
+* [[HousingDestroyDecorControlOpen]]
+* [[HousingDestroyDecorControlOpen2]]
+* [[HousingEnterEditMode]]
+* [[HousingExitEditMode]]
+* [[HousingFreePlaceControlClose]]
+* [[HousingFreePlaceDecorCancelled]]
+* [[HousingFreePlaceDecorMoveBegin]]
+* [[HousingFreePlaceDecorMoveEnd]]
+* [[HousingFreePlaceDecorMoving]]
+* [[HousingFreePlaceDecorPlaced]]
+* [[HousingFreePlaceDecorQuery]]
+* [[HousingHookDecorPlaced]]
+* [[HousingMannequinClose]]
+* [[HousingMannequinOpen]]
+* [[HousingMyResidenceDecorChanged]]
+* [[HousingNamePropertyOpen]]
+* [[HousingNeighborhoodRecieved]]
+* [[HousingNeighborInviteAccepted]]
+* [[HousingNeighborInviteDeclined]]
+* [[HousingNeighborInviteRecieved]]
+* [[HousingNeighborsLoaded]]
+* [[HousingNeighborUpdate]]
+* [[HousingPanelControlClose]]
+* [[HousingPanelControlOpen]]
+* [[HousingPlotsRecieved]]
+* [[HousingPrivacyUpdated]]
+* [[HousingRandomResidenceListRecieved]]
+* [[HousingResult]]
+* [[HousingResultInterceptRequest]]
+* [[HousingResultInterceptResponse]]
+* [[HousingSelectHook]]
+* [[HousingSelectIvalidHook]]
+* [[HousingStorageListRecieved]]
+* [[HousingVendorListRecieved]]
 
 ## Interface Menu
 Event | Type | Description
@@ -202,6 +257,10 @@ Event | Type | Description
 [[InterfaceMenu_ToggleReportBug]] | |
 [[InterfaceMenu_ToggleReportPlayer]] | |
 [[InterfaceMenu_ToggleSets]] | |
+
+## Player
+
+## Windows Management
 
 
 ## Undocumented
@@ -246,12 +305,6 @@ Event | Type | Description
 * [[CommodityAuctionRemoved]]
 * [[CommodityInfoResults]]
 * [[CountdownTick]]
-* [[CraftingDiscoveryHotCold]]
-* [[CraftingInterrupted]]
-* [[CraftingSchematicComplete]]
-* [[CraftingSchematicLearned]]
-* [[CraftingStationClose]]
-* [[CraftingUpdateCurrent]]
 * [[CRB_Collectables/CRB_Collectables.lua:		Apollo.RegisterEventHandler("GenericEvent_OpenTo" .. strEventBase, "OnOpenTab", self)]]
 * [[CRB_Nameplates/CRB_Nameplates.lua:		Apollo.RegisterEventHandler(str, "RequestUpdateAllNameplateRewards", self)]]
 * [[CRB_TargetFrame/CRB_TargetFrame.lua:		Apollo.RegisterEventHandler(str, "RequestUpdateAllNameplateRewards", self)]]
@@ -270,10 +323,6 @@ Event | Type | Description
 * [[Dialog_ShowState]]
 * [[DragDropSysBegin]]
 * [[DragDropSysEnd]]
-* [[DuelAccepted]]
-* [[DuelCancelWarning]]
-* [[DuelLeftArea]]
-* [[DuelStateChanged]]
 * [[Dungeons_IncreasePoints]]
 * [[DyeLearned]]
 * [[ElderPointsGained]]
@@ -503,51 +552,6 @@ Event | Type | Description
 * [[HideInstanceGameModeDialog]]
 * [[HighlightProgressOption]]
 * [[HintArrowDistanceUpdate]]
-* [[HousingActivateDecorIcon]]
-* [[HousingBasicsUpdated]]
-* [[HousingBuildComplete]]
-* [[HousingBuildStarted]]
-* [[HousingButtonCrate]]
-* [[HousingButtonLandscape]]
-* [[HousingButtonList]]
-* [[HousingButtonRemodel]]
-* [[HousingButtonVendor]]
-* [[HousingConfirmReplace]]
-* [[HousingDeactivateDecorIcon]]
-* [[HousingDestroyDecorControlOpen]]
-* [[HousingDestroyDecorControlOpen2]]
-* [[HousingEnterEditMode]]
-* [[HousingExitEditMode]]
-* [[HousingFreePlaceControlClose]]
-* [[HousingFreePlaceDecorCancelled]]
-* [[HousingFreePlaceDecorMoveBegin]]
-* [[HousingFreePlaceDecorMoveEnd]]
-* [[HousingFreePlaceDecorMoving]]
-* [[HousingFreePlaceDecorPlaced]]
-* [[HousingFreePlaceDecorQuery]]
-* [[HousingHookDecorPlaced]]
-* [[HousingMannequinClose]]
-* [[HousingMannequinOpen]]
-* [[HousingMyResidenceDecorChanged]]
-* [[HousingNamePropertyOpen]]
-* [[HousingNeighborhoodRecieved]]
-* [[HousingNeighborInviteAccepted]]
-* [[HousingNeighborInviteDeclined]]
-* [[HousingNeighborInviteRecieved]]
-* [[HousingNeighborsLoaded]]
-* [[HousingNeighborUpdate]]
-* [[HousingPanelControlClose]]
-* [[HousingPanelControlOpen]]
-* [[HousingPlotsRecieved]]
-* [[HousingPrivacyUpdated]]
-* [[HousingRandomResidenceListRecieved]]
-* [[HousingResult]]
-* [[HousingResultInterceptRequest]]
-* [[HousingResultInterceptResponse]]
-* [[HousingSelectHook]]
-* [[HousingSelectIvalidHook]]
-* [[HousingStorageListRecieved]]
-* [[HousingVendorListRecieved]]
 * [[HudAlert_ToggleLoreWindow]]
 * [[InputChangedUpdateSuggested]]
 * [[InputReturn]]
