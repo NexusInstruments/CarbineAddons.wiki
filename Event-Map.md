@@ -346,6 +346,7 @@ Event | Type | Description
 [[AdvMalgraveResourceSet]] | |  
 [[AdvMalgraveShowResource]] | |  
 [[AdvMalgraveUpdateResource]] | | 
+[[Dungeons_IncreasePoints]] | | 
 [[Protogames_EventTally]] | | 
 [[Protogames_PersonalPoint]] | |  
 [[WhitevaleAdvResource]] | |  
@@ -388,6 +389,13 @@ Event | Type | Description
 * [[GalacticArchiveEntryAdded]]
 * [[GalacticArchiveRefresh]]
 
+## Mail
+* [[MailAddAttachment]]
+* [[MailBoxActivate]]
+* [[MailBoxDeactivate]]
+* [[MailRead]]
+* [[MailResult]]
+
 ## Path
 * [[LoadExplorerMission]]
 * [[LoadSettlerMission]]
@@ -405,6 +413,22 @@ Event | Type | Description
 ## Player
 
 ## Public Events
+* [[PublicEventBombDropped]]
+* [[PublicEventBombStatus]]
+* [[PublicEventCleared]]
+* [[PublicEventEnd]]
+* [[PublicEventInitiateVote]]
+* [[PublicEventLeave]]
+* [[PublicEventLiveStatsUpdate]]
+* [[PublicEventLocationAdded]]
+* [[PublicEventLocationRemoved]]
+* [[PublicEventObjectiveLocationAdded]]
+* [[PublicEventObjectiveLocationRemoved]]
+* [[PublicEventObjectiveUpdate]]
+* [[PublicEventStart]]
+* [[PublicEventUpdate]]
+* [[PublicEventVoteEnded]]
+* [[PublicEventVoteTallied]]
 
 ## PvP
 * [[MatchEntered]]
@@ -508,7 +532,6 @@ Event | Type | Description
 * [[Dialog_ShowState]]
 * [[DragDropSysBegin]]
 * [[DragDropSysEnd]]
-* [[Dungeons_IncreasePoints]]
 * [[ElderPointsGained]]
 * [[EpisodeStateChanged]]
 * [[ErrorDialogSetSelection]]
@@ -756,15 +779,9 @@ Event | Type | Description
 * [[LFGWindowHasBeenClosed]]
 * [[LiveEvent_ToggleWindow]]
 * [[LiveEvent_WindowClosed]]
-
 * [[LogOut]]
 * [[LuaChatLogMessage]]
 * [[LuaError]]
-* [[MailAddAttachment]]
-* [[MailBoxActivate]]
-* [[MailBoxDeactivate]]
-* [[MailRead]]
-* [[MailResult]]
 * [[MapGhostMode]]
 * [[MapPulseTimer]]
 * [[MapTrackedUnitDisable]]
@@ -861,22 +878,6 @@ Event | Type | Description
 * [[ProgressClickHighlightTime]]
 * [[ProgressClickWindowCompletionLevel]]
 * [[ProgressClickWindowDisplay]]
-* [[PublicEventBombDropped]]
-* [[PublicEventBombStatus]]
-* [[PublicEventCleared]]
-* [[PublicEventEnd]]
-* [[PublicEventInitiateVote]]
-* [[PublicEventLeave]]
-* [[PublicEventLiveStatsUpdate]]
-* [[PublicEventLocationAdded]]
-* [[PublicEventLocationRemoved]]
-* [[PublicEventObjectiveLocationAdded]]
-* [[PublicEventObjectiveLocationRemoved]]
-* [[PublicEventObjectiveUpdate]]
-* [[PublicEventStart]]
-* [[PublicEventUpdate]]
-* [[PublicEventVoteEnded]]
-* [[PublicEventVoteTallied]]
 * [[QuestFloater]]
 * [[QuestHighlightChanged]]
 * [[QuestInit]]
