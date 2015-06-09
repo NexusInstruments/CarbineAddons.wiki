@@ -95,6 +95,8 @@ Event | Type | Description
 ## Combat
 * [[AttackMissed]]
 * [[CombatMomentum]]
+* [[DamageOrHealingDone]]
+* [[Death]]
 * [[EnteredCombat]]
 
 ## Combat Log
@@ -499,8 +501,6 @@ Event | Type | Description
 * [[CRB_Nameplates/CRB_Nameplates.lua:		Apollo.RegisterEventHandler(str, "RequestUpdateAllNameplateRewards", self)]]
 * [[CRB_TargetFrame/CRB_TargetFrame.lua:		Apollo.RegisterEventHandler(str, "RequestUpdateAllNameplateRewards", self)]]
 * [[CSIKeyPressed]]
-* [[DamageOrHealingDone]]
-* [[Death]]
 * [[DecorPreviewClose]]
 * [[DecorPreviewOpen]]
 * [[Dialog_Close]]
