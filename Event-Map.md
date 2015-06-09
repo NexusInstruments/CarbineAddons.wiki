@@ -418,9 +418,6 @@ Event | Type | Description
 * [[CityDirectionsClose]]
 * [[CityDirectionsList]]
 * [[ClearSpellThreshold]]
-* [[CloseCommDisplay]]
-* [[CloseTradeskillTrainerWindow]]
-* [[CloseVendorWindow]]
 * [[CodexWindowHasBeenClosed]]
 * [[CommodityAuctionFilledPartial]]
 * [[CommodityAuctionRemoved]]
@@ -971,6 +968,9 @@ Event | Type | Description
 * [[ZoneMapWindowModeChange]]
 
 ## Interface
+* [[CloseCommDisplay]]
+* [[CloseTradeskillTrainerWindow]]
+* [[CloseVendorWindow]]
 * [[HideAllTutorials]]
 * [[HideBank]]
 * [[HideClueUI]]
