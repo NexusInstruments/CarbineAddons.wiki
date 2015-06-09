@@ -397,6 +397,8 @@ Event | Type | Description
 * [[MailResult]]
 
 ## Path
+* [[PathAbilityUpdated]]
+* [[PathLevelUp]]
 * [[LoadExplorerMission]]
 * [[LoadSettlerMission]]
 * [[LoadSoldierMission]]
@@ -820,8 +822,6 @@ Event | Type | Description
 * [[OptionsUpdated_UnitFramesUpdated]]
 * [[OwnedCommodityOrders]]
 * [[OwnedItemAuctions]]
-* [[PathAbilityUpdated]]
-* [[PathLevelUp]]
 * [[PendingWorldRemovalCancel]]
 * [[PendingWorldRemovalWarning]]
 * [[PersonaUpdateCharacterStats]]
