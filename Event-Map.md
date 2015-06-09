@@ -370,10 +370,19 @@ Event | Type | Description
 ## Lore
 
 ## Path
+* [[LoadExplorerMission]]
+* [[LoadSettlerMission]]
+* [[LoadSoldierMission]]
+* [[SettlerBuildResult]]
+* [[SettlerBuildStatusUpdate]]
+* [[SettlerHubClose]]
+* [[SettlerHubReward]]
+* [[SettlerHubUpdated]]
 * [[SoldierHoldoutDeath]]
 * [[SoldierHoldoutEnd]]
 * [[SoldierHoldoutNextWave]]
 * [[SoldierHoldoutStatus]]
+
 
 ## Player
 
@@ -604,16 +613,6 @@ Event | Type | Description
 * [[Inspect]]
 * [[Interaction]]
 * [[InteractiveUnitChanged]]
-* [[InvokeCraftingWindow]]
-* [[InvokeFriendsList]]
-* [[InvokeNeighborsList]]
-* [[InvokeScientistExperimentation]]
-* [[InvokeSettlerBuild]]
-* [[InvokeShuttlePrompt]]
-* [[InvokeSoldierBuild]]
-* [[InvokeTaxiWindow]]
-* [[InvokeTradeskillTrainerWindow]]
-* [[InvokeVendorWindow]]
 * [[ItemAdded]]
 * [[ItemAuctionBidPosted]]
 * [[ItemAuctionBidResult]]
@@ -706,9 +705,7 @@ Event | Type | Description
 * [[LFGWindowHasBeenClosed]]
 * [[LiveEvent_ToggleWindow]]
 * [[LiveEvent_WindowClosed]]
-* [[LoadExplorerMission]]
-* [[LoadSettlerMission]]
-* [[LoadSoldierMission]]
+
 * [[LogOut]]
 * [[LuaChatLogMessage]]
 * [[LuaError]]
@@ -903,11 +900,7 @@ Event | Type | Description
 * [[ScriptResurrect]]
 * [[SetPlayerPath]]
 * [[SetProgressClickTimes]]
-* [[SettlerBuildResult]]
-* [[SettlerBuildStatusUpdate]]
-* [[SettlerHubClose]]
-* [[SettlerHubReward]]
-* [[SettlerHubUpdated]]
+
 
 * [[SpecChanged]]
 * [[SpellCastFailed]]
@@ -953,9 +946,6 @@ Event | Type | Description
 * [[UpdateInventory]]
 * [[UpdatePathXp]]
 * [[UpdateRecent]]
-* [[UpdateResurrectDialog]]
-* [[UpdateSoldierBuild]]
-* [[UpdateSpellThreshold]]
 * [[VarChange_FrameCount]]
 * [[VarChange_ZoneName]]
 * [[VendorItemsUpdated]]
@@ -978,6 +968,16 @@ Event | Type | Description
 * [[HideDye]]
 * [[HideIncapacitationBar]]
 * [[HideInstanceGameModeDialog]]
+* [[InvokeCraftingWindow]]
+* [[InvokeFriendsList]]
+* [[InvokeNeighborsList]]
+* [[InvokeScientistExperimentation]]
+* [[InvokeSettlerBuild]]
+* [[InvokeShuttlePrompt]]
+* [[InvokeSoldierBuild]]
+* [[InvokeTaxiWindow]]
+* [[InvokeTradeskillTrainerWindow]]
+* [[InvokeVendorWindow]]
 * [[ShowActionBarShortcut]]
 * [[ShowActionBarShortcutDocked]]
 * [[ShowBank]]
@@ -1036,5 +1036,9 @@ Event | Type | Description
 * [[ToggleTradeSkillsInventory]]
 * [[ToggleWhoWindow]]
 * [[ToggleZoneMap]]
+* [[UpdateResurrectDialog]]
+* [[UpdateSoldierBuild]]
+* [[UpdateSpellThreshold]]
+
 
 ## Misc
