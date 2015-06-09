@@ -27,18 +27,6 @@ Event | Type | Description
 ----- | ---- | ------------
 [[ActionSetError]] | R | Triggered when ActionSet (LAS) fails to switch
 
-## Adventures
-Event | Type | Description
------ | ---- | ------------
-[[AdvLevianBayHideUI]] | |  
-[[AdvLevianBayTeamDead]] | |  
-[[AdvLevianBayUpdatePosition]] | |  
-[[AdvLevianBayUpdateProgress]] | |  
-[[AdvMalgraveHideResource]] | |  
-[[AdvMalgraveResourceSet]] | |  
-[[AdvMalgraveShowResource]] | |  
-[[AdvMalgraveUpdateResource]] | |  
-
 ## Challenges
 Event | Type | Description
 ----- | ---- | ------------
@@ -308,6 +296,20 @@ Event | Type | Description
 * [[HousingVendorListRecieved]]
 
 ## Instances
+Event | Type | Description
+----- | ---- | ------------
+[[AdvLevianBayHideUI]] | |  
+[[AdvLevianBayTeamDead]] | |  
+[[AdvLevianBayUpdatePosition]] | |  
+[[AdvLevianBayUpdateProgress]] | |  
+[[AdvMalgraveHideResource]] | |  
+[[AdvMalgraveResourceSet]] | |  
+[[AdvMalgraveShowResource]] | |  
+[[AdvMalgraveUpdateResource]] | | 
+[[Protogames_EventTally]] | | 
+[[Protogames_PersonalPoint]] | |  
+[[WhitevaleAdvResource]] | |  
+[[WhitevaleAdvShow]] | |  
 
 ## Interface Menu
 Event | Type | Description
@@ -324,6 +326,21 @@ Event | Type | Description
 [[InterfaceMenu_ToggleReportPlayer]] | |
 [[InterfaceMenu_ToggleSets]] | |
 
+## Loot
+* [[LootAssigned]]
+* [[LootBindcheck]]
+* [[LootedItem]]
+* [[LootedMoney]]
+* [[LootRoll]]
+* [[LootRollAllPassed]]
+* [[LootRollPassed]]
+* [[LootRollSelected]]
+* [[LootRollUpdate]]
+* [[LootRollWon]]
+* [[LootStackItemSentToTradeskillBag]]
+* [[LootTakenBy]]
+* [[MasterLootUpdate]]
+
 ## Lore
 
 ## Path
@@ -333,14 +350,15 @@ Event | Type | Description
 ## Trade
 
 ## Windows Management
-
+* [[WindowManagementAdd]]
+* [[WindowManagementReady]]
+* [[WindowManagementUpdate]]
 
 ## Undocumented
 * [[AbilitiesWindowClose]]
 * [[AbilityAMPs_ToggleDirtyBit]]
 * [[AbilityBookChange]]
 * [[AcceptProgressInput]]
-
 * [[ActivateCCStateStun]]
 * [[AlertAchievement]]
 * [[AlertTitle]]
@@ -675,18 +693,6 @@ Event | Type | Description
 * [[LoadSettlerMission]]
 * [[LoadSoldierMission]]
 * [[LogOut]]
-* [[LootAssigned]]
-* [[LootBindcheck]]
-* [[LootedItem]]
-* [[LootedMoney]]
-* [[LootRoll]]
-* [[LootRollAllPassed]]
-* [[LootRollPassed]]
-* [[LootRollSelected]]
-* [[LootRollUpdate]]
-* [[LootRollWon]]
-* [[LootStackItemSentToTradeskillBag]]
-* [[LootTakenBy]]
 * [[LuaChatLogMessage]]
 * [[LuaError]]
 * [[MailAddAttachment]]
@@ -699,7 +705,6 @@ Event | Type | Description
 * [[MapTrackedUnitDisable]]
 * [[MapTrackedUnitUpdate]]
 * [[MarketplaceWindowClose]]
-* [[MasterLootUpdate]]
 * [[MatchEntered]]
 * [[MatchExited]]
 * [[MatchFinished]]
@@ -822,8 +827,6 @@ Event | Type | Description
 * [[ProgressClickHighlightTime]]
 * [[ProgressClickWindowCompletionLevel]]
 * [[ProgressClickWindowDisplay]]
-* [[Protogames_EventTally]]
-* [[Protogames_PersonalPoint]]
 * [[PublicEventBombDropped]]
 * [[PublicEventBombStatus]]
 * [[PublicEventCleared]]
@@ -1015,12 +1018,7 @@ Event | Type | Description
 * [[WarPartyBossTokensUpdated]]
 * [[WarPartyMatchResults]]
 * [[WarplotBattleStateChanged]]
-* [[WhitevaleAdvResource]]
-* [[WhitevaleAdvShow]]
 * [[WhoResponse]]
-* [[WindowManagementAdd]]
-* [[WindowManagementReady]]
-* [[WindowManagementUpdate]]
 * [[ZoneMap_OpenMapToQuest]]
 * [[ZoneMapPing]]
 * [[ZoneMapPlayerIndicatorUpdated]]
