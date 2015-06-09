@@ -93,6 +93,11 @@ Event | Type | Description
 * [[ChatZone]]
 
 ## Combat
+* [[AttackMissed]]
+* [[CombatMomentum]]
+* [[EnteredCombat]]
+
+## Combat Log
 * [[CombatLogAbsorption]]
 * [[CombatLogBuildSwitch]]
 * [[CombatLogCCState]]
@@ -127,8 +132,6 @@ Event | Type | Description
 * [[CombatLogString]]
 * [[CombatLogTransference]]
 * [[CombatLogVitalModifier]]
-* [[CombatMomentum]]
-* [[EnteredCombat]]
 
 ## Communicator
 * [[CommDisplay_Closed]]
@@ -468,7 +471,6 @@ Event | Type | Description
 * [[AlwaysShowTradeskills]]
 * [[AppearanceChanged]]
 * [[ApplicationWindowSizeChanged]]
-* [[AttackMissed]]
 * [[AuctionWindowClose]]
 * [[AvailableMail]]
 * [[BankSlotPurchased]]
